@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(img/фон.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.wrapper{
+    width: min(30%, 600px);
+    height: 75vh;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 10px  rgba(0, 0, 0, .1);
+    color: #fff;
+    border-radius: 30px;
+    padding: min(2em, 40%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.wrapper-title{
+    margin-top: 1em;
+    font-size: 3rem;
+    font-weight: 900;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+form{
+    width: min(500px, 100%);
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+form > div{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 30px;
+    margin: 30px 0 30px;
+}
+
+.wrapper-box-input{
+    box-sizing: border-box;
+    min-width: 0;
+    height: 7vh;
+    background: transparent;
+    flex-grow: 1;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 45px;
+    font: inherit;
+    color: #fff;
+    padding: 1em;
+    background-color: #8787872c;
+    transition: 150ms ease;
+}
+
+form input:hover{
+    border: 5px solid rgba(89, 255, 0, 0.2);
+}
+
+form input:focus{
+    outline: none;
+    border-color: rgb(41, 70, 37);
+}
+
+form input::placeholder{
+    font-size: 18px;
+    font-weight: 600;
+    color: rgba(167, 255, 156, 0.5);
+}
+
+.wrapper-btn{
+    width: 60%;
+    height: 60px;
+    margin-top: 1em;
+    border: none;
+    outline: none;
+    background-color: rgb(111, 188, 100);
+    border-radius: 45px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    font-size: 20px;
+    cursor: pointer;
+    color: #333;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 150ms ease;
+}
+
+.wrapper-btn:hover{
+    background-color: rgb(138, 225, 126);
+}
+
+.wrapper-btn:focus{
+    outline: none;
+    background-color: rgb(67, 114, 61);
+}
+
+.wrapper-link{
+    text-align: center;
+    font: inherit;
+    margin: 5px 0 10px;
+}
+
+.wrapper-link-p .wrapper-link-a{
+    color: rgba(167, 255, 156, 0.5);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.wrapper-link-a:hover{
+    text-decoration: underline;
+}
+
+form div.incorrect input.wrapper-box-input{
+    border-color: #ff4b4b;
+}
+
+#error-message{
+    color: #ff4b4b;
+}
